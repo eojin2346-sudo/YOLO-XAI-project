@@ -1,0 +1,8 @@
+ultralytics==8.3.235
+opencv-python
+matplotlib
+seaborn>=0.13
+pandas
+numpy
+# YOLO-V8-CAM이 사용
+ttach
